@@ -7,7 +7,7 @@
 #*.idx
 #*.ifo
 #*.babylon_final
-#*.tar.gz
+*.tar.gz
 
 local*
 move_to_stardict.sh
